@@ -1,0 +1,36 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude: [build/**]
+  # Strong mode settings
+  strong-mode:
+    implicit-casts: false
+    implicit-dynamic: false
+
+  # Customize specific rules
+  errors:
+    require_trailing_commas: warning # Make trailing commas optional
+    prefer_single_quotes: ignore # Allow double quotes
+
+# Linter rules customization
+linter:
+  rules:
+    # Disable some restrictive rules
+    avoid_print: ignore # Allow print statements for debugging
+    prefer_const_constructors: ignore
+    prefer_const_declarations: ignore
+
+    # Enable useful rules
+    prefer_final_fields: true
+    prefer_final_locals: true
+    unnecessary_this: true
+
+# FORMATTING SPECIFIC SETTINGS - Add this section
+formatter:
+  line-length: 120 # Increase from default 80 (most important!)
+  page-width: 120
+  # Optional: control specific formatting behaviors
+  # enable-experimental: true
