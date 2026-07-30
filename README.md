@@ -1,59 +1,70 @@
-# Ticket
+# TEGY – Graduation Project | QA & UI/UX
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.17.
+## Project Overview
+TEGY is an AI-powered speech translation and dubbing platform developed as a graduation project. The platform provides both Web and Mobile applications, enabling users to translate, dub, and manage multimedia content through an intuitive and user-friendly interface.
 
-## Development server
+## My Roles
+- Software Quality Assurance (QA)
+- UI/UX Designer
 
-To start a local development server, run:
+## QA Responsibilities
+- Conducted Exploratory Testing for both Web and Mobile applications.
+- Executed Functional Testing across major user workflows.
+- Performed End-to-End testing for critical business scenarios.
+- Validated UI consistency and application behavior.
+- Tested positive, negative, and edge-case scenarios.
+- Verified bug fixes through Retesting.
+- Performed Regression Testing after new updates.
+- Reported defects with clear reproduction steps.
+- Collaborated with developers to improve software quality and user experience.
 
-```bash
-ng serve
-```
+## UI/UX Responsibilities
+- Designed and improved user interfaces for Web and Mobile screens.
+- Created user-centered interface layouts with a focus on usability.
+- Improved user flows to provide a smoother experience.
+- Ensured consistency in colors, typography, spacing, and design components.
+- Reviewed and refined screens based on usability principles and team feedback.
+- Worked closely with the development team to ensure accurate implementation of the designs.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Platforms Tested
+- Web Application
+- Android Application
 
-## Code scaffolding
+## Testing Types
+- Exploratory Testing
+- Functional Testing
+- End-to-End Testing
+- Regression Testing
+- Retesting
+- UI Testing
+- Usability Testing
+- Smoke Testing
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Tools & Technologies
+- Figma
+- Jira *(if used)*
+- Postman *(if used)*
+- Chrome DevTools
+- Android Emulator / Physical Android Device
 
-```bash
-ng generate component component-name
-```
+## Key Features Tested
+- Authentication
+- User Profile
+- AI Translation Workflow
+- Media Upload
+- Dashboard
+- Navigation
+- Forms Validation
+- Error Handling
+- Responsive UI
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Project Outcome
+Contributed to improving the application's quality, usability, and overall user experience by combining software testing with UI/UX design practices throughout the development lifecycle.
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+### Role
+**Software QA Engineer & UI/UX Designer**
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Project Type
+Graduation Project
